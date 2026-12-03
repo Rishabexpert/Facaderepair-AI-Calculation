@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Frontend/Assets/UI/UI%20Documents/Panel/Panel.uss?fileID=7433441132597879392&amp;guid=7cdaab72b7cc54644b4ee65f91918815&amp;type=3#Panel" />
+    <Style src="project://database/Assets/Backend/Assets/Legacy%20UI/Main%20UI/Settings/Settings.uss?fileID=7433441132597879392&amp;guid=edfb1bac7ad827843a6e71a1152d17e1&amp;type=3#Settings" />
+    <ui:VisualElement name="PanelRoot" picking-mode="Ignore" class="PanelRoot">
+        <ui:VisualElement name="PanelHeaderContainer" class="PanelHeaderContainer" style="border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgb(40, 40, 40); border-right-color: rgb(40, 40, 40); border-top-color: rgb(40, 40, 40); border-bottom-color: rgb(40, 40, 40); border-top-left-radius: 5px; border-top-right-radius: 5px; height: 20px; justify-content: flex-start; flex-grow: 0;" />
+        <ui:VisualElement name="PanelContainer" class="PanelContainer">
+            <ui:VisualElement name="PanelToolbar" class="PanelContent" style="height: 20px; flex-grow: 0; visibility: visible; display: none;" />
+            <ui:VisualElement name="PanelContent" class="PanelContent" style="padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px; justify-content: center; align-items: center;">
+                <ui:VisualElement name="DisplayArea" style="width: 100%; height: 100%;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

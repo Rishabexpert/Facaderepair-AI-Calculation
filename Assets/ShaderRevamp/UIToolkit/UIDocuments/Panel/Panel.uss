@@ -1,0 +1,90 @@
+.PanelRoot {
+    flex-grow: 1;
+    background-color: rgb(25, 25, 25);
+}
+
+.PanelHeaderContainer {
+    height: 40px;
+    justify-content: center;
+    background-color: rgb(40, 40, 40);
+    margin-top: 1px;
+    margin-right: 1px;
+    margin-bottom: 0;
+    margin-left: 1px;
+    flex-direction: row;
+}
+
+.PanelHeader {
+    background-color: rgb(40, 40, 40);
+    align-self: flex-start;
+    justify-content: center;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+.PanelHeaderLabel {
+    color: rgb(196, 196, 196);
+    -unity-text-align: middle-left;
+    margin-top: 4px;
+    margin-right: 4px;
+    margin-bottom: 2px;
+    margin-left: 2px;
+    padding-top: 2px;
+    padding-right: 2px;
+    padding-bottom: 4px;
+    padding-left: 1px;
+    align-self: flex-start;
+    font-size: 12px;
+    -unity-font-definition: url("project://database/Assets/Frontend/Assets/UI/Fonts/Segoe%20UI.asset?fileID=11400000&guid=6b637c41525c0e24392f1db8fa2fd7ae&type=2#Segoe UI");
+}
+
+.PanelContainer {
+    flex-grow: 1;
+    background-color: rgb(25, 25, 25);
+    padding-top: 0;
+    padding-right: 1px;
+    padding-bottom: 1px;
+    padding-left: 1px;
+}
+
+.PanelContent {
+    flex-grow: 1;
+    background-color: rgb(56, 56, 56);
+}
+
+.PanelHeader:hover {
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+    background-color: rgb(48, 48, 48);
+}
+
+.PanelHeader_Active {
+    background-color: rgb(56, 56, 56);
+    align-self: flex-start;
+    justify-content: center;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+.ActiveIndicator {
+    flex-grow: 1;
+    height: 6px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    display: flex;
+    flex-direction: row;
+    background-image: url("project://database/Assets/Frontend/Assets/UI/UI%20Documents/Panel/ActivePanelHeaderIndicator.png?fileID=2800000&guid=2477e7039dc3d624795245673d798030&type=3#ActivePanelHeaderIndicator");
+    visibility: hidden;
+}
+
+#Panel {
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.project-settings-dialog {
+}

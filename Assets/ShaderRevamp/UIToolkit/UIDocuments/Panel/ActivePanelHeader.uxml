@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Main%20UI/Panel/Panel.uss?fileID=7433441132597879392&amp;guid=7cdaab72b7cc54644b4ee65f91918815&amp;type=3#Panel" />
+    <ui:VisualElement name="PanelHeader" class="PanelHeader_Active" style="opacity: 1;">
+        <ui:VisualElement name="ActiveIndicator" picking-mode="Ignore" class="ActiveIndicator" style="visibility: hidden; background-color: rgb(44, 93, 135); background-image: none; border-top-left-radius: 3px; border-top-right-radius: 2px;">
+            <ui:VisualElement name="ActiveIndicator" picking-mode="Ignore" class="ActiveIndicator" style="visibility: visible; background-image: none; background-color: rgb(56, 56, 56); top: 2px; border-top-left-radius: 2px; border-top-right-radius: 2px;" />
+        </ui:VisualElement>
+        <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PanelHeaderLabel" class="PanelHeaderLabel" />
+        <ui:VisualElement name="UiToolkitAidsFix" style="flex-grow: 1; height: 1px; background-color: rgb(56, 56, 56); width: 100%;" />
+    </ui:VisualElement>
+</ui:UXML>

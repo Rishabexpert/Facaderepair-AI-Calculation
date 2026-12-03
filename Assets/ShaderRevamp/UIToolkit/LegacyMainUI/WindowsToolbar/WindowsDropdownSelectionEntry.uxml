@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="WindowsDropdownSelectionEntry" style="height: 22px; justify-content: flex-start; flex-direction: row;">
+        <ui:VisualElement name="Selection" class="DropdownSelection" style="flex-grow: 1; position: absolute; width: 100%; height: 100%;" />
+        <ui:VisualElement name="InitialMargin" picking-mode="Ignore" style="width: 33px;" />
+        <ui:Label tabindex="-1" text="Description" parse-escape-sequences="true" display-tooltip-when-elided="true" picking-mode="Ignore" name="DescriptionLabel" style="font-size: 12px; -unity-text-align: middle-left; -unity-font-style: bold; -unity-font-definition: url(&apos;project://database/Assets/UI/Fonts/Segoe%20UI.asset?fileID=11400000&amp;guid=6b637c41525c0e24392f1db8fa2fd7ae&amp;type=2#Segoe UI&apos;); color: rgb(36, 36, 36);" />
+        <ui:VisualElement name="SeperationMargin" picking-mode="Ignore" style="flex-grow: 1; width: 50px;" />
+        <ui:VisualElement name="ShortcutContainer" picking-mode="Ignore" style="flex-grow: 1; flex-direction: row-reverse;">
+            <ui:VisualElement name="ShortcutMargin" picking-mode="Ignore" style="flex-grow: 0; width: 13px;" />
+            <ui:Label tabindex="-1" text="Shortcut" parse-escape-sequences="true" display-tooltip-when-elided="true" picking-mode="Ignore" name="ShortcutLabel" style="font-size: 12px; -unity-text-align: middle-left; -unity-font-style: bold; -unity-font-definition: url(&apos;project://database/Assets/UI/Fonts/Segoe%20UI.asset?fileID=11400000&amp;guid=6b637c41525c0e24392f1db8fa2fd7ae&amp;type=2#Segoe UI&apos;); color: rgb(36, 36, 36);" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

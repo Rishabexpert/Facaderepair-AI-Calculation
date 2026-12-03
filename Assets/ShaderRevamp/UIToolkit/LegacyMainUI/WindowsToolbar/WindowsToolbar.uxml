@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Main%20UI/Windows%20Toolbar/WindowsToolbar.uss?fileID=7433441132597879392&amp;guid=824e48063e397d14daf283a9da4ea903&amp;type=3#WindowsToolbar" />
+    <ui:VisualElement name="WindowsToolbarRoot" style="height: 22px; background-color: rgb(255, 255, 255); flex-grow: 0; flex-direction: row;">
+        <ui:VisualElement name="Seperator" style="background-color: rgb(242, 242, 242); position: absolute; height: 2px; width: 100%; top: 20px;" />
+    </ui:VisualElement>
+</ui:UXML>

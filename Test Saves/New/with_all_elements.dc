@@ -1,0 +1,347 @@
+{
+	"utcTimeStamp": 5250650850875276353,
+    "userName": "Default User",
+    "projectSettingsData": {
+        "brickDimensionsMm": {
+            "x": 210.0,
+            "y": 50.0
+        },
+        "wallHeightMm": 1020.0,
+        "mortarThicknessMm": 10.0,
+        "motionJointThicknessMm": 5.0,
+        "globalRevealType": 0
+    },
+    "wallSegments": [
+        {
+            "uuid": "0f78a868-15d7-49ec-8162-9470b0bf6363",
+            "lengthMeters": 1.8600000143051148,
+            "lengthMm": 1860.0,
+            "isRow0StartWithHalfBrick": false,
+            "isLooseUnRoundedLength": false,
+            "isDesignClosingWall": false,
+            "floorPlanWallDirection": 1,
+            "floorPlanVisualPosition": {
+                "x": -1.2218730449676514,
+                "y": 0.0,
+                "z": 0.7745427489280701
+            },
+            "rectCutouts": [
+                {
+                    "userReqBottomRightPosMm": {
+                        "x": 980.0,
+                        "y": 240.0
+                    },
+                    "userReqSizeMm": {
+                        "x": 345.0,
+                        "y": 455.0
+                    },
+                    "finalBottomRightPosMm": {
+                        "x": 990.0,
+                        "y": 230.0
+                    },
+                    "finalClampedSizeMm": {
+                        "x": 345.0,
+                        "y": 480.0
+                    },
+                    "anchorBrickId": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "lintelType": 0
+                }
+            ],
+            "motionJoints": [
+                {
+                    "xPositionMm": 1425.0,
+                    "thicknessMm": 10.0
+                }
+            ],
+            "referenceGridLinesHorizontal": [],
+            "referenceGridLinesVertical": [],
+            "leftPitchCutout": {
+                "isPlaced": true,
+                "isLeftSideDirection": true,
+                "pitchTanValue": 0.8390995860099793,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 300.0,
+                "pitchDegree": 40.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 1.0199999809265137
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 930.0,
+                    "y": 1020.0
+                },
+                "wallLocalLevelHeightMeters": 0.30000001192092898
+            },
+            "rightPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": false,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            }
+        },
+        {
+            "uuid": "82c79490-1ced-4244-86c5-eb1e8e843fd6",
+            "lengthMeters": 2.630000114440918,
+            "lengthMm": 2630.0,
+            "isRow0StartWithHalfBrick": false,
+            "isLooseUnRoundedLength": false,
+            "isDesignClosingWall": false,
+            "floorPlanWallDirection": 2,
+            "floorPlanVisualPosition": {
+                "x": -1.2218730449676514,
+                "y": 0.0,
+                "z": 0.7745427489280701
+            },
+            "rectCutouts": [
+                {
+                    "userReqBottomRightPosMm": {
+                        "x": 1441.5,
+                        "y": 240.0
+                    },
+                    "userReqSizeMm": {
+                        "x": 345.0,
+                        "y": 455.0
+                    },
+                    "finalBottomRightPosMm": {
+                        "x": 1451.5,
+                        "y": 230.0
+                    },
+                    "finalClampedSizeMm": {
+                        "x": 345.0,
+                        "y": 480.0
+                    },
+                    "anchorBrickId": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "lintelType": 0
+                },
+                {
+                    "userReqBottomRightPosMm": {
+                        "x": 2101.5,
+                        "y": 300.0
+                    },
+                    "userReqSizeMm": {
+                        "x": 345.0,
+                        "y": 455.0
+                    },
+                    "finalBottomRightPosMm": {
+                        "x": 2111.5,
+                        "y": 290.0
+                    },
+                    "finalClampedSizeMm": {
+                        "x": 345.0,
+                        "y": 480.0
+                    },
+                    "anchorBrickId": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "lintelType": 0
+                }
+            ],
+            "motionJoints": [
+                {
+                    "xPositionMm": 789.0,
+                    "thicknessMm": 5.0
+                }
+            ],
+            "referenceGridLinesHorizontal": [],
+            "referenceGridLinesVertical": [],
+            "leftPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": true,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            },
+            "rightPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": false,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            }
+        },
+        {
+            "uuid": "15c1c043-f20d-494c-9300-274c6a0c5595",
+            "lengthMeters": 1.8600000143051148,
+            "lengthMm": 1860.0,
+            "isRow0StartWithHalfBrick": true,
+            "isLooseUnRoundedLength": false,
+            "isDesignClosingWall": false,
+            "floorPlanWallDirection": 3,
+            "floorPlanVisualPosition": {
+                "x": -1.2218730449676514,
+                "y": 0.0,
+                "z": 0.7745427489280701
+            },
+            "rectCutouts": [
+                {
+                    "userReqBottomRightPosMm": {
+                        "x": 1420.0,
+                        "y": 300.0
+                    },
+                    "userReqSizeMm": {
+                        "x": 200.0,
+                        "y": 200.0
+                    },
+                    "finalBottomRightPosMm": {
+                        "x": 1430.0,
+                        "y": 290.0
+                    },
+                    "finalClampedSizeMm": {
+                        "x": 200.0,
+                        "y": 180.0
+                    },
+                    "anchorBrickId": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "lintelType": 0
+                }
+            ],
+            "motionJoints": [
+                {
+                    "xPositionMm": 655.0,
+                    "thicknessMm": 10.0
+                }
+            ],
+            "referenceGridLinesHorizontal": [],
+            "referenceGridLinesVertical": [],
+            "leftPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": true,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            },
+            "rightPitchCutout": {
+                "isPlaced": true,
+                "isLeftSideDirection": false,
+                "pitchTanValue": 0.5773502588272095,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 483.06439208984377,
+                "pitchDegree": 30.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 1.8600001335144044,
+                    "y": 1.0199999809265137
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 929.9998168945313,
+                    "y": 1020.0
+                },
+                "wallLocalLevelHeightMeters": 1.5569356679916382
+            }
+        },
+        {
+            "uuid": "7493662d-724f-4712-9520-f98c6fb61595",
+            "lengthMeters": 2.630000114440918,
+            "lengthMm": 2630.0,
+            "isRow0StartWithHalfBrick": true,
+            "isLooseUnRoundedLength": false,
+            "isDesignClosingWall": true,
+            "floorPlanWallDirection": 0,
+            "floorPlanVisualPosition": {
+                "x": -1.2218730449676514,
+                "y": 0.0,
+                "z": 0.7745427489280701
+            },
+            "rectCutouts": [],
+            "motionJoints": [
+                {
+                    "xPositionMm": 875.0,
+                    "thicknessMm": 10.0
+                },
+                {
+                    "xPositionMm": 1544.0,
+                    "thicknessMm": 5.0
+                },
+                {
+                    "xPositionMm": 2124.0,
+                    "thicknessMm": 5.0
+                }
+            ],
+            "referenceGridLinesHorizontal": [],
+            "referenceGridLinesVertical": [],
+            "leftPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": true,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            },
+            "rightPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": false,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            }
+        }
+    ]
+}

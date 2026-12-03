@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="WindowsToolbar" src="project://database/Assets/UI/Main%20UI/Windows%20Toolbar/WindowsToolbar.uxml?fileID=9197481963319205126&amp;guid=63ab46dd14dc71d4c989a8fe8d869426&amp;type=3#WindowsToolbar" />
+    <ui:Template name="Panel" src="project://database/Assets/UI/Main%20UI/Panel/Panel.uxml?fileID=9197481963319205126&amp;guid=877ffe15f32b2c24fb2c7b2e607f2bd8&amp;type=3#Panel" />
+    <Style src="project://database/Assets/UI/Main%20UI/Panel/Panel.uss?fileID=7433441132597879392&amp;guid=7cdaab72b7cc54644b4ee65f91918815&amp;type=3#Panel" />
+    <Style src="project://database/Assets/UI/Main%20UI/Windows%20Toolbar/WindowsToolbar.uss?fileID=7433441132597879392&amp;guid=824e48063e397d14daf283a9da4ea903&amp;type=3#WindowsToolbar" />
+    <ui:VisualElement name="Master" style="flex-grow: 1;">
+        <ui:Instance template="WindowsToolbar" name="WindowsToolbar" />
+        <ui:VisualElement name="MasterContainer" picking-mode="Ignore" style="flex-direction: row; flex-grow: 1;">
+            <ui:VisualElement style="flex-grow: 1; flex-direction: row;">
+                <ui:VisualElement name="Cont" style="flex-grow: 1;">
+                    <ui:Instance template="Panel" name="Panel" style="height: 149px;" />
+                    <ui:Instance template="Panel" name="Panel" style="position: relative; flex-shrink: 0; flex-grow: 1;" />
+                </ui:VisualElement>
+                <ui:Instance template="Panel" name="Panel" style="width: 653px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="FloatingContainer" picking-mode="Ignore" style="flex-grow: 1; position: absolute; width: 100%; height: 100%;" />
+        <ui:TextField picking-mode="Ignore" label="Text Field" value="filler text" name="FocusDummy" style="position: absolute; opacity: 1; left: -200%; top: -200%;" />
+    </ui:VisualElement>
+</ui:UXML>

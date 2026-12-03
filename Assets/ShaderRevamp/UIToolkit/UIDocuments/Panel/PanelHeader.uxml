@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Main%20UI/Panel/Panel.uss?fileID=7433441132597879392&amp;guid=7cdaab72b7cc54644b4ee65f91918815&amp;type=3#Panel" />
+    <ui:VisualElement name="PanelHeader" class="PanelHeader">
+        <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PanelHeaderLabel" class="PanelHeaderLabel" />
+        <ui:VisualElement name="UiToolkitAidsFix" class="PanelHeader" style="flex-grow: 1; height: 1px; background-color: rgb(40, 40, 40); width: 100%;" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,131 @@
+#unity-text-input {
+    background-color: rgb(42, 42, 42);
+    border-left-color: rgb(33, 33, 33);
+    border-right-color: rgb(33, 33, 33);
+    border-top-color: rgb(33, 33, 33);
+    border-bottom-color: rgb(33, 33, 33);
+    padding-top: 2px;
+    padding-right: 2px;
+    padding-bottom: 4px;
+    padding-left: 2px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    font-size: 12px;
+}
+
+Label {
+    color: rgb(196, 196, 196);
+    font-size: 11px;
+    -unity-text-align: middle-left;
+}
+
+#unity-low-button {
+    background-color: rgb(53, 53, 53);
+    -unity-background-image-tint-color: rgb(196, 196, 196);
+    border-left-color: rgb(43, 43, 43);
+    border-right-color: rgb(43, 43, 43);
+    border-top-color: rgb(43, 43, 43);
+    border-bottom-color: rgb(43, 43, 43);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-left-width: 1px;
+    border-bottom-width: 0;
+    width: 12px;
+    height: 12px;
+}
+
+#unity-high-button {
+    background-color: rgb(53, 53, 53);
+    -unity-background-image-tint-color: rgb(196, 196, 196);
+    border-left-color: rgb(43, 43, 43);
+    border-right-color: rgb(43, 43, 43);
+    border-top-color: rgb(43, 43, 43);
+    border-bottom-color: rgb(43, 43, 43);
+    border-top-width: 0;
+    border-right-width: 1px;
+    border-left-width: 1px;
+    border-bottom-width: 1px;
+    width: 12px;
+    height: 12px;
+}
+
+#unity-tracker {
+    background-color: rgb(53, 53, 53);
+    border-left-color: rgb(43, 43, 43);
+    border-right-color: rgb(43, 43, 43);
+    border-top-color: rgb(43, 43, 43);
+    border-bottom-color: rgb(43, 43, 43);
+}
+
+#unity-dragger {
+    background-color: rgb(83, 83, 83);
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+    width: 10px;
+    margin-left: -2px;
+}
+
+#unity-dragger:hover {
+    background-color: rgb(95, 95, 95);
+}
+
+Scroller {
+    width: 12px;
+}
+
+#unity-slider {
+    width: 12px;
+    min-width: 12px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+#unity-text-input:hover {
+    background-color: rgb(42, 42, 42);
+    border-left-color: rgb(101, 101, 101);
+    border-right-color: rgb(101, 101, 101);
+    border-top-color: rgb(101, 101, 101);
+    border-bottom-color: rgb(101, 101, 101);
+    padding-top: 2px;
+    padding-right: 2px;
+    padding-bottom: 4px;
+    padding-left: 2px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.unity-toggle__checkmark {
+    height: 12px;
+    width: 12px;
+    -unity-background-image-tint-color: rgb(196, 196, 196);
+    background-color: rgb(42, 42, 42);
+    border-left-color: rgb(33, 33, 33);
+    border-right-color: rgb(33, 33, 33);
+    border-top-color: rgb(33, 33, 33);
+    border-bottom-color: rgb(33, 33, 33);
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 2px;
+}
+
+.unity-toggle__checkmark:hover {
+    border-left-color: rgb(101, 101, 101);
+    border-right-color: rgb(101, 101, 101);
+    border-top-color: rgb(101, 101, 101);
+    border-bottom-color: rgb(101, 101, 101);
+}
+
+.unity-toggle__checkmark:selected {
+    background-color: rgb(54, 98, 160);
+}
+
+FloatField TextElement {
+    margin-left: 4px;
+}

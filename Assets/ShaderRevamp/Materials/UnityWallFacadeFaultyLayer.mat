@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4303908885188111469
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UnityWallFacadeFaultyLayer
+  m_Shader: {fileID: 4800000, guid: 650dd9526735d5b46b79224bc6e94025, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2003
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BrickDataTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CutoutDataTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CutoutsTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FaultyBrickDataTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _JointDataTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _JointsTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MotionJointDataTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RectCutoutDataTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendOp: 0
+    - _BrickHeight: 50
+    - _BrickLength: 210
+    - _BrickLengthCheckThreshold: 0.01
+    - _CompensationBrickCount: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _CutoutCount: 0
+    - _DataTextureSize: 1024
+    - _DataTextureSizeMotionJoints: 16
+    - _DataTextureSizeRectCutouts: 16
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EdgeBrickId: 131313
+    - _FaultyBrickCount: 0
+    - _HasLeftPitchCutout: 0
+    - _HasRightPitchCutout: 0
+    - _HighlightBrickId: -1
+    - _IsLeftInterlocked: 0
+    - _IsLeftOpen: 1
+    - _IsRightInterlocked: 0
+    - _IsRightOpen: 1
+    - _JointCount: 0
+    - _JointMortarBuffer: 10
+    - _LeftPitchCutoutPitchTan: 0
+    - _LeftPitchCutoutWallLevelHeightPointMeters: 0
+    - _MinimumBrickLength: 45
+    - _MortarThickness: 10
+    - _MotionJointCount: 0
+    - _MotionJointThickness: 5
+    - _PitchCutoutLineAAWidth: 0.75
+    - _PitchCutoutLineWidth: 0.75
+    - _PitchCutoutOpacity: 0.35
+    - _QueueOffset: 3
+    - _RectCutoutCount: 0
+    - _RightPitchCutoutPitchTan: 0
+    - _RightPitchCutoutWallLevelHeightPointMeters: 0
+    - _SampleGI: 0
+    - _ShowCompensationBricks: 1
+    - _ShowDebugLengthColors: 0
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _StartWithHalfBrick: 0
+    - _Surface: 0
+    - _ThreeQuarterBrickCount: 0
+    - _WallHeight: 1010
+    - _WallLength: 1860
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 0.83137256, g: 0.105882354, b: 0.105882354, a: 1}
+    - _BrickColor: {r: 0.8, g: 0.3, b: 0.3, a: 1}
+    - _BrickHighlightColor: {r: 1, g: 1, b: 0, a: 0.2}
+    - _Color: {r: 0.83137256, g: 0.105882354, b: 0.105882354, a: 1}
+    - _CompensationBrickColor: {r: 0, g: 0.8, b: 0, a: 1}
+    - _CutoutColor: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+    - _FaultyBrickColor: {r: 1, g: 0, b: 0, a: 1}
+    - _HighlightColor: {r: 1, g: 1, b: 0, a: 0.2}
+    - _HoverHighlightOverlayColor: {r: 1, g: 1, b: 1, a: 0.2}
+    - _JointColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+    - _LeftPitchCutoutWallCenterOffsetPointMeters: {r: 0, g: 0, b: 0, a: 0}
+    - _LeftPitchCutoutWallCenterOffsetPointMm: {r: 0, g: 0, b: 0, a: 0}
+    - _LeftPitchCutoutWallLevelHeightPointMeters: {r: 0, g: 0, b: 0, a: 0}
+    - _LeftPitchCutoutWallTopCornerPointMeters: {r: 0, g: 0, b: 0, a: 0}
+    - _MortarColor: {r: 1, g: 0.7028302, b: 0.7028302, a: 1}
+    - _MotionJointBorderLineColor: {r: 0.14, g: 1, b: 0, a: 1}
+    - _PitchCutoutLineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RectCutoutLLintelColor: {r: 1, g: 0.95, b: 0, a: 1}
+    - _RectCutoutLintelColor: {r: 1, g: 0.95, b: 0, a: 1}
+    - _RectCutoutTLintelColor: {r: 0, g: 0.7, b: 1, a: 1}
+    - _RightPitchCutoutWallCenterOffsetPointMeters: {r: 0, g: 0, b: 0, a: 0}
+    - _RightPitchCutoutWallCenterOffsetPointMm: {r: 0, g: 0, b: 0, a: 0}
+    - _RightPitchCutoutWallLevelHeightPointMeters: {r: 0, g: 0, b: 0, a: 0}
+    - _RightPitchCutoutWallTopCornerPointMeters: {r: 0, g: 0, b: 0, a: 0}
+    - _ThreeQuarterBrickColor: {r: 0, g: 0, b: 0.8, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

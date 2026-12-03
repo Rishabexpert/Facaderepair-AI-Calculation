@@ -1,0 +1,128 @@
+/* Vector3 Field Styling */
+.unity-vector2-field,
+.unity-vector3-field {
+    flex-direction: row !important;
+    height: 21px !important;
+    margin: 4px 0 !important;
+}
+
+.unity-vector2-field__input,
+.unity-vector3-field__input {
+    flex-direction: row !important;
+    flex-grow: 1 !important;
+    margin-left: 4px !important;
+    background-color: transparent !important; /* Remove dark background from container */
+    border-width: 0 !important; /* Remove border from container */
+}
+
+.unity-vector2-field__input .unity-float-field,
+.unity-vector3-field__input .unity-float-field {
+    flex-direction: row !important;
+    width: 85px !important;
+    margin-right: 8px !important;
+    flex-shrink: 0 !important;
+}
+
+/* Custom labels for Length/Width/Height */
+.unity-vector2-field__input .unity-float-field__label,
+.unity-vector3-field__input .unity-float-field__label {
+    min-width: auto !important;
+    width: auto !important;
+    padding-right: 4px !important;
+    -unity-text-align: middle-left !important;
+    font-size: 11px !important;
+    color: rgb(212, 212, 212) !important;
+    margin-right: 2px !important;
+    overflow: visible !important;
+}
+
+/* Input field styling - more specific selectors */
+.unity-float-field__input,
+.unity-integer-field__input,
+.unity-text-field__input {
+    height: 20px !important;
+    background-color: rgb(42, 42, 42) !important;
+    border-color: rgb(32, 32, 32) !important;
+    border-width: 1px !important;
+    border-top-width: 2px !important;
+    border-radius: 3px !important;
+    padding: 1px 4px !important;
+    font-size: 11px !important;
+    color: rgb(212, 212, 212) !important;
+}
+
+/* Enum Field Styling */
+.unity-enum-field__input {
+    background-color: rgb(81, 81, 81) !important;
+    border-color: rgb(41, 41, 41) !important;
+    color: rgb(212, 212, 212) !important;
+    border-width: 1px !important;
+    border-radius: 3px !important;
+    height: 21px !important;
+    font-size: 11px !important;
+    padding: 1px 4px !important;
+}
+
+.unity-enum-field__arrow {
+    -unity-background-image-tint-color: rgb(197, 197, 197) !important;
+    width: 8px !important;
+    height: 8px !important;
+    margin-top: 1px !important;
+    margin-right: 2px !important;
+    scale: 0.7 !important;
+    opacity: 0.8 !important;
+}
+
+/* Enum dropdown menu styling */
+.unity-base-popup-field__container {
+    background-color: rgb(56, 56, 56) !important;
+    border-color: rgb(41, 41, 41) !important;
+}
+
+.unity-base-popup-field__item {
+    padding: 2px 4px !important;
+    color: rgb(212, 212, 212) !important;
+    font-size: 11px !important;
+    height: 20px !important;
+    background-color: rgb(56, 56, 56) !important;
+}
+
+.unity-base-popup-field__item:hover {
+    background-color: rgb(81, 81, 81) !important;
+}
+
+.unity-base-popup-field__item:checked {
+    background-color: rgb(44, 93, 135) !important;
+}
+
+.unity-base-popup-field__checkmark {
+    -unity-background-image-tint-color: rgb(212, 212, 212) !important;
+    scale: 0.8 !important;
+}
+
+/* Button styling */
+.unity-button {
+    background-color: rgb(88, 88, 88) !important;
+    border-color: rgb(36, 36, 36) !important;
+    color: rgb(212, 212, 212) !important;
+    border-width: 1px !important;
+    border-radius: 3px !important;
+    margin: 1px !important;
+    height: 24px !important;
+}
+
+.unity-button:hover:enabled {
+    background-color: rgb(100, 100, 100) !important;
+}
+
+.unity-button:active {
+    background-color: rgb(44, 93, 135) !important;
+}
+
+.clickable-logo {
+    -unity-background-image-tint-color: rgb(94, 94, 94) !important;
+}
+
+.clickable-logo:hover {
+    -unity-background-image-tint-color: rgb(245, 245, 245) !important;
+}

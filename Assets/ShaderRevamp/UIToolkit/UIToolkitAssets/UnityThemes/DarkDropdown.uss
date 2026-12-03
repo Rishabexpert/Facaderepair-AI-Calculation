@@ -1,0 +1,38 @@
+.unity-base-dropdown {
+    color: white;
+}
+
+.unity-base-dropdown > .unity-base-dropdown__container-outer {
+    font-size: 12px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.unity-base-dropdown > .unity-base-dropdown__container-outer > .unity-scroll-view {
+    background-color: rgba(38, 38, 38, 0.8);
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Hide scrollbars - try these different approaches */
+.unity-base-dropdown .unity-scroll-view__vertical-scroller,
+.unity-base-dropdown .unity-scroll-view__horizontal-scroller {
+    display: none;
+}
+
+/* Alternative if above doesn't work */
+.unity-base-dropdown .unity-scroller {
+    width: 0;
+    height: 0;
+    visibility: hidden;
+}
+
+.unity-base-dropdown__item {
+    height: 22px;
+}
+
+.unity-base-dropdown__checkmark {
+    height: 13px;
+    width: 11px;
+    -unity-background-image-tint-color: white; /* Makes checkmark white */
+}

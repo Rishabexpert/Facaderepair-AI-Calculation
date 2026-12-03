@@ -1,0 +1,17 @@
+Developer: Arnab
+
+New files - 
+
+SideViewUI.cs
+UIManager.cs
+
+Modified Files -
+
+SideViewInput.cs
+MainProgram_ReferenceFields_ProcessPartSegment.cs
+MainProgram_Bricks_UnityBricks.cs
+
+Changes overview -
+
+- Make bricks calculate brick pattern based on global absolute horizontal and vertical brick increments, taking into account half or full brick positions for cutout bottom right positions.
+- Added UUIDs to Wall Segment, Reference Field, CutOut and Motion Joint data structs for easier identification and modification.

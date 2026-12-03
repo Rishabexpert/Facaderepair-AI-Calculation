@@ -1,0 +1,77 @@
+{
+	"utcTimeStamp": 5250650850875276353,
+    "userName": "Default User",
+    "projectSettingsData": {
+        "brickDimensionsMm": {
+            "x": 210.0,
+            "y": 50.0
+        },
+        "wallHeightMm": 1020.0,
+        "mortarThicknessMm": 10.0,
+        "motionJointThicknessMm": 5.0,
+        "globalRevealType": 0
+    },
+    "wallSegments": [
+        {
+            "uuid": "d228fae9-cac3-4165-ace5-d3933eac19c1",
+            "lengthMeters": 1.75,
+            "lengthMm": 1750.0,
+            "startWithHalfBrick": false,
+            "isLooseUnRoundedLength": false,
+            "isClosingWall": false,
+            "floorPlanWallDirection": 1,
+            "floorPlanVisualPosition": {
+                "x": -1.56890869140625,
+                "y": 0.0,
+                "z": 0.6638936400413513
+            },
+            "rectCutouts": [],
+            "motionJoints": [
+                {
+                    "xPositionMm": 708.0,
+                    "thicknessMm": 5.0
+                },
+                {
+                    "xPositionMm": 1198.0,
+                    "thicknessMm": 5.0
+                }
+            ],
+            "referenceGridLinesHorizontal": [],
+            "referenceGridLinesVertical": [],
+            "leftPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": true,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            },
+            "rightPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": false,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            }
+        }
+    ]
+}

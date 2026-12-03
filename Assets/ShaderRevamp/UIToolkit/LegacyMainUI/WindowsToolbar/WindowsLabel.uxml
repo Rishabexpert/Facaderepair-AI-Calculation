@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Main%20UI/Windows%20Toolbar/WindowsToolbar.uss?fileID=7433441132597879392&amp;guid=824e48063e397d14daf283a9da4ea903&amp;type=3#WindowsToolbar" />
+    <ui:VisualElement name="WindowsLabel" style="align-self: flex-start; height: 20px; display: flex;">
+        <ui:VisualElement name="Selection" class="Selection" />
+        <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" picking-mode="Ignore" style="font-size: 12px; -unity-text-align: middle-left; -unity-font-style: bold; -unity-font-definition: url(&apos;project://database/Assets/UI/Fonts/Segoe%20UI.asset?fileID=11400000&amp;guid=6b637c41525c0e24392f1db8fa2fd7ae&amp;type=2#Segoe UI&apos;); color: rgb(36, 36, 36);" />
+        <ui:VisualElement name="DropdownContainer" style="position: absolute; scale: 1 1; translate: 0 100%; bottom: -1px;">
+            <ui:VisualElement name="Dropdown" style="flex-grow: 1; background-color: rgb(242, 242, 242); flex-direction: row; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-left-color: rgb(204, 204, 204); border-right-color: rgb(204, 204, 204); border-top-color: rgb(204, 204, 204); border-bottom-color: rgb(204, 204, 204); padding-top: 2px; padding-right: 2px; padding-bottom: 2px; padding-left: 2px; visibility: hidden;">
+                <ui:VisualElement name="DropdownSelectionContainer" style="flex-grow: 1;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

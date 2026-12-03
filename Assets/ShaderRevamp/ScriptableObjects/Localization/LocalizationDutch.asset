@@ -1,0 +1,238 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6a08bb03f62fd545944ce1d3044d287, type: 3}
+  m_Name: LocalizationDutch
+  m_EditorClassIdentifier: 
+  sideView: Vooraanzicht
+  topView: Bovenaanzicht
+  newDesign: Nieuw Ontwerp
+  loadDesign: Ontwerp Openen
+  saveDesign: Sla Project Op
+  projectSettings: 'Project instellingen '
+  motionJointMode: Dilatatie Modus
+  rectCutoutMode: Sparing Modus
+  pitchCutoutMode: Hellingsuitsnede Modus
+  hierarchy: "Hi\xEBrarchie"
+  hierarchyDesignUnsaved: Niet Opgeslagen Ontwerp*
+  inspector: 'Eigenschappen '
+  wallSegment: Gevel Onderdeel
+  newRectCutout: Nieuwe Sparing
+  newPitchCutout: Nieuwe toonhoogte-uitsparing
+  rectCutout: Sparing
+  pitchCutout: Hellingsuitsnede
+  motionJoint: Dilatatie
+  motionJointEnd: Dilatatie Einde
+  referenceGridLine: Referentie Rasterlijn
+  bridge: Brug
+  stopper: Stopper
+  jointFiller: Voegvuller
+  positionMm: Positie (mm)
+  sizeMm: Formaat (mm)
+  originPositionMm: Positie (mm)
+  centerOffsetMm: Middenverschuiving (mm)
+  levelHeightMm: Niveauhoogte (mm)
+  pitchAngleDegrees: Hellingshoek (graden)
+  direction: Richting
+  horizontal: Horizontaal
+  vertical: Verticaal
+  bottom: onderkant
+  top: bovenkant
+  start: start
+  end: einde
+  bottomLeft: linksonder
+  bottomRight: rechtsonder
+  topLeft: linksboven
+  topRight: rechtsboven
+  motionJointLoosePlacementEnabled: Losse Plaatsing Dilatatie Ingeschakeld
+  bom: Stuklijst
+  bomBillOfMaterials: Stuklijst (Bill Of Materials)
+  qty: Aantal
+  unit: Eenheid
+  description: Omschrijving
+  remark: Opmerking
+  pcs: st
+  exportBom: Exporteer BOM
+  brick: Hele Stenen
+  threeQuarterBrick: Drieklezoren
+  cutBrick: Gezaagde Stenen
+  lengthMm: Lengte (mm)
+  length: Lengte
+  width: Breedte
+  height: Dikte
+  left: links
+  right: recht
+  brickDimensionsMm: Steen afmetingen (mm)
+  brickThicknessMm: Breedte baksteen (mm)
+  brickLengthMm: Lengte baksteen (mm)
+  brickHeightMm: Baksteen Hoogte (mm)
+  buttJointWidthMm: Stootvoeg (mm)
+  buildingHeightMm: Gevel Hoogte (mm)
+  motionJointWidthMm: Lintvoeg (mm)
+  lintelType: Type Latei
+  revealType: Negge Diepte
+  layerType: Laag Type
+  standType: Stellage
+  lintelFormattedType: Latei {0}
+  apply: Toepassen
+  save: Opslaan
+  ok: "Ok\xE9"
+  cancel: Annuleren
+  yes: Ja
+  no: Nee
+  designConfiguration: Ontwerp Configuratie
+  defaultDesignFileName: Drystack Ontwerp
+  saveDesignError: Fout Bij Opslaan Van Ontwerp
+  loadDesignError: Fout Bij Openen Van Ontwerp
+  updateProjectSettings: Projectinstellingen Bijwerken
+  updateWallSegmentError: Update Wall Segment Error
+  updateMotionJointError: Fout Bij Dilatatie Bijwerken
+  updateCutoutError: Fout Bij Sparing Bijwerken
+  updateReferenceGridLineError: Fout bij bijwerken referentie rasterlijn
+  updatePitchCutoutError: Fout bij bijwerken hellingsuitsnede
+  deleteElements: Elementen Verwijderen
+  inputWallSegment: Muursegment Invoeren
+  topViewApplyButtonDialog: Wijzigingen kunnen alleen worden toegepast in de zijweergave.
+  inspectorChangesWillBeRoundedDialog: "Opmerking: De ingevoerde waarden worden afgerond
+    om het metselpatroon in stand\_te\_houden."
+  cannotEditMultipleItemsTogether: Het is niet mogelijk deze objecten tegelijk te
+    bewerken.
+  saveDesignErrorEmptyDesignMessage: "Dit project bevat geen muursegmenten.\n\nEr
+    moet tenminste \xE9\xE9n muursegment aanwezig zijn om een project op te kunnen
+    slaan."
+  saveDesignInvalidStateMessage: 'Opslaan is niet mogelijk!
+
+
+    Het ontwerp is
+    niet valide. Valideer de input en probeer opnieuw.'
+  loadDesignErrorCorruptDesignMessage: "Kan het geselecteerde bestand niet openen!\n\nHet
+    bestand lijkt corrupt te zijn. Selecteer een ander ontwerp of cre\xEBer een nieuw
+    ontwerp."
+  invalidWallSegmentDeletionErrorMessagePrefix: Het is niet mogelijk deze delete-actie
+    uit te voeren
+  deleteWallSegmentNotFoundErrorMessage: Er zijn geen muursegmenten gevonden in het
+    huidige ontwerp.
+  deleteWallSegmentMustIncludeLastErrorMessage: Deze actie moet ookde voorgaande
+    muursegmenten bevatten.
+  deleteWallSegmentMustBeConsecutiveErrorMessage: Muursegmenten moeten aaneengesloten
+    zijn om te kunnen verwijderen.
+  inputWallSegmentLengthTooLongErrorMessage: 'Deze invoer is langer dan toegestaan!
+
+
+    Invoer
+    kan niet langer zijn dan {0:N0} mm voor 1 muursegment.'
+  inputWallSegmentLengthTooShortErrorMessage: 'Muursegment is te kort!
+
+
+    De invoerlengte
+    kan niet minder dan {0:N0} mm bedragen.'
+  inputProjectSettingsBrickLengthExistingWallSegmentsTooShortErrorMessage: "Update
+    van het project met de ingevoerde steenlengte (mm) is niet mogelijk!\n\nE\xE9n
+    of meerdere muursegmenten zullen te kort worden. Update de steen lengte naar
+    een valide waarde."
+  inputProjectSettingsOutOfAllowedBoundsErrorMessage: 'De ingevoerde lengte voor
+    {0:N0} ligt buiten de toegestane waarden!
+
+
+    Update de waarde naar een valide
+    invoer. Invoergrootte moet tussen {1:N0} mm en {2:N0} mm zijn.'
+  updateMotionJointInvalidPositionErrorMessage: Met deze invoer komt de dilatatie
+    komt op een ongeldige positie uit. Pas de invoer aan naar geldige waarden.
+  updateCutoutInvalidPositionErrorMessage: Met deze invoer komt de sparing komt op
+    een ongeldige positie uit. Pas de invoer aan naar geldige waarden.
+  updateReferenceGridLineInvalidPositionErrorMessage: Deze referentie rasterlijn
+    zal in een ongeldige positie op het wandsegment staan met deze waarden. Probeer
+    het opnieuw met andere positie- of groottewaarden.
+  updatePitchCutoutInvalidValuesErrorMessage: Deze hellingsuitsnede zal een ongeldige
+    combinatie van parameters op het wandsegment hebben met deze waarden. Probeer
+    het opnieuw met andere middenoffset, niveauhoogte en hellingshoekgraadwaarden.
+  inputWallRoundEntryAvoidTripleDigitsMessage: 'Invoer afronden op koppenmaat?
+
+
+    Ja:
+    Invoer wordt afgerond naar dichtstbijzijnde streklengte
+
+
+    Nee: Invoer wordt
+    niet afgerond en gesneden stenen zijn vereist'
+  inputWallRoundEntryToNearestThreeQuarterMessage: 'Invoer afronden op de dichtstbijzijnde
+    driekwartgrootte?
+
+
+    Ja: Invoer wordt afgerond op de lengte van stenen en
+    een driekwart lengte wordt toegevoegd om de lengte van de steen {0:N0} mm nauwkeuriger
+    aan te geven zonder stenen te hoeven snijden
+
+
+    Nee: Invoer wordt niet afgerond
+    op driekwart lengte'
+  inputWallRoundEntryAvoidCutBrickMessage: 'Invoer afronden op koppenmaat?
+
+
+    Ja:
+    Invoer wordt afgerond naar dichtstbijzijnde streklengte
+
+
+    Nee: Invoer wordt
+    niet afgerond en gesneden stenen zijn vereist'
+  inputWallSegmentWillContainTripleDigitsMessage: Wandsegment zal een niet-rasterlengte
+    hebben
+  inputWallSegmentWillContainThreeQuarterCutBricksMessage: Wandsegmentlengte zal
+    een driekwart lengte zijn waarbij stenen gesneden moeten worden
+  inputWallInsertLengthPromptMessage: Muursegment met een lengte van '{0:N0} mm'
+    invoegen?
+  bomExportedSuccessfullyDialogMessage: Stuklijst succesvol geexporteerd.
+  bomExportFailedDialogMessage: Stuklijst kon niet geexporteerd worden. Probeer het
+    opnieuw.
+  cutoutWillBecomeOpenEndedAtRightEdge: De rechterrand van uitsparing {0} ligt te
+    dicht bij het rechteruiteinde van het muursegment. Daarom wordt deze aan de rechterkant
+    open, zodat het bakstenen muurpatroon consistent blijft.
+  cutoutWasRemovedAtRightEdge: Uitsparing {0} is verwijderd, omdat de oorspronkelijke
+    positie buiten het rechteruiteinde van het wandsegment lag, ter compensatie voor
+    patroonconsistentie.
+  pitchCutoutAlreadyExistsOnThisSide: Er is al een toonhoogte-uitsparing aan de {0}-zijde
+    van deze muur.
+  rectCutoutInvalidUpdateReasonWallStart: De {0} hoek zal te dicht bij de startzijde
+    van wandsegment {1} zijn.
+  rectCutoutInvalidUpdateReasonWallEnd: De {0} hoek zal te dicht bij de eindzijde
+    van wandsegment {1} zijn.
+  rectCutoutInvalidUpdateReasonMotionJoint: De {0} hoek zal te dicht bij dilatatie
+    nummer {1} zijn.
+  rectCutoutInvalidUpdateReasonRectCutout: De {0} hoek zal te dicht bij de {2} rand
+    van uitsnede nummer {1} zijn.
+  rectCutoutInvalidUpdateMainMessage: "Uitsnede {0} op wandsegment {1} zal in een
+    ongeldige positie of grootte zijn met deze waarden.\n\n{2}. \n\nProbeer het opnieuw
+    met andere positie- of groottewaarden."
+  motionJointInvalidUpdateReasonWallStart: De positie zal te dicht bij de startzijde
+    van wandsegment {0} zijn.
+  motionJointInvalidUpdateReasonWallEnd: De positie zal te dicht bij de eindzijde
+    van wandsegment {0} zijn.
+  motionJointInvalidUpdateReasonMotionJoint: De positie zal te dicht bij dilatatie
+    nummer {0} zijn.
+  motionJointInvalidUpdateReasonRectCutout: De positie zal te dicht bij de {1} rand
+    van uitsnede nummer {0} zijn.
+  motionJointInvalidUpdateMainMessage: "Dilatatie {0} op wandsegment {1} zal in een
+    ongeldige positie zijn met deze waarden.\n\n{2}. \n\nProbeer het opnieuw met
+    een andere positiewaarde."
+  refGridLineInvalidUpdateReasonWallStartEnd: De positie zal buiten het {1} van wandsegment
+    {0} zijn.
+  refGridLineInvalidUpdateMainMessage: "{0} referentie rasterlijn {1} op wandsegment
+    {2} zal in een ongeldige positie zijn met deze waarden.\n\n{3}. \n\nProbeer het
+    opnieuw met een andere positiewaarde."
+  pitchCutoutInvalidUpdateMainMessage: 'De {0} hellingsuitsnede op wandsegment {1}
+    zal ongeldig zijn met deze waarden.
+
+
+    Probeer het opnieuw met andere waarden.'
+  wallSegmentInvalidUpdateMotionJointMessage: 'Kan wandlengte niet verkorten: Dilatatie
+    {0} is te dicht bij wandeinde met nieuwe afmetingen.'
+  wallSegmentInvalidUpdateRectCutoutMessage: 'Kan wandafmetingen niet wijzigen: Uitsnede
+    {0} is te dicht bij wandeinde met nieuwe afmetingen.'

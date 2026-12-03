@@ -1,0 +1,268 @@
+.hierarchy-header-container {
+    background-color: rgb(36, 36, 36);
+    padding: 3px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(26, 26, 26);
+}
+
+.hierarchy-header-label {
+    color: rgb(196, 196, 196);    
+    -unity-font-style: bold;
+    font-size: 12px;
+    -unity-text-align: middle-left;
+}
+
+.hierarchy-item {
+    min-height: 20px;
+    flex-shrink: 0;
+}
+
+.hierarchy-item-content {
+    flex-grow: 1;
+    flex-direction: row;
+}
+
+.hierarchy-row {
+    flex-direction: row;
+    align-items: center;
+    min-height: 20px;
+}
+
+.hierarchy-item-hover {
+    background-color: rgb(68, 68, 68);
+}
+
+.hierarchy-item:hover {
+    background-color: rgb(120, 120, 120);
+}
+
+.hierarchy-item.selected {
+    background-color: rgb(44, 93, 135);
+}
+
+.hierarchy-foldout {
+    width: 16px;
+    height: 16px;
+    font-size: 8px;
+    -unity-text-align: middle-center;
+    color: rgb(196, 196, 196);
+    margin-right: 2px;
+}
+
+.hierarchy-foldout-expanded {
+    rotate: 90deg;
+}
+
+.hierarchy-foldout-spacer {
+    width: 12px;
+    height: 12px;
+    margin: 0 2px;
+}
+
+.hierarchy-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+    background-image: url("project://database/Packages/com.unity.collab-proxy/Editor/PlasticSCM/Assets/Images/d_iconemptyfolder.png");
+    -unity-background-image-tint-color: rgb(196, 196, 196);
+}
+
+.hierarchy-label {
+    -unity-text-align: middle-left;
+    color: rgb(196, 196, 196);
+    font-size: 12px;
+    margin-left: 2px;
+    flex-grow: 1;
+}
+
+.hierarchy-container{
+    /*padding-left: 14px !important;*/
+    /*padding-top: 6px !important;*/
+}
+
+.hierarchy-children {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.component-container {
+    margin: 4px;
+    padding: 4px;
+    background-color: rgb(65, 65, 65);
+    border-radius: 3px;
+}
+
+.component-header {
+    padding: 4px;
+    color: rgb(196, 196, 196);
+    -unity-font-style: bold;
+    background-color: rgb(88, 88, 88);
+    border-radius: 2px;
+    margin-bottom: 4px;
+}
+
+.field-container {
+    margin: 1px 0;
+}
+
+.field-label {
+    min-width: 100px;
+    max-width: 100px;
+    color: rgb(196, 196, 196);
+    -unity-text-align: middle-left;
+    padding-right: 4px;
+}
+
+.field-input {
+    height: 18px;
+}
+
+.field-input:focus {
+    border-color: rgb(44, 93, 135);
+}
+
+.unity-base-field__label {
+    color: rgb(196, 196, 196) !important;
+    min-width: 120px;
+}
+
+.unity-base-field__input {
+    background-color: rgb(42, 42, 42) !important;
+    border-color: rgb(32, 32, 32) !important;
+    color: rgb(196, 196, 196) !important;
+    height: 18px !important;
+    font-size: 11px !important;
+    -unity-text-align: middle-left;
+}
+
+.unity-enum-field__input {
+    background-color: rgb(42, 42, 42) !important;
+    border-color: rgb(32, 32, 32) !important;
+    color: rgb(196, 196, 196) !important;
+    height: 18px !important;
+    font-size: 11px !important;
+}
+
+.unity-enum-field__arrow {
+    -unity-background-image-tint-color: rgb(196, 196, 196) !important;
+}
+
+.unity-popup-field__input {
+    background-color: rgb(42, 42, 42) !important;
+    border-color: rgb(32, 32, 32) !important;
+    color: rgb(196, 196, 196) !important;
+}
+
+.unity-vector2-field {
+    margin: 1px 0;
+    height: 18px;
+}
+
+.unity-vector2-field__input {
+    flex-direction: row;
+}
+
+.unity-vector2-field__label {
+    color: rgb(196, 196, 196) !important;
+    min-width: 120px;
+}
+
+.unity-vector2-field__input FloatField {
+    width: 50px;
+    margin: 0 1px;
+}
+
+.unity-vector2-field__input .unity-base-field__input {
+    background-color: rgb(42, 42, 42);
+    border-color: rgb(32, 32, 32);
+    color: rgb(196, 196, 196);
+    height: 18px;
+    -unity-text-align: middle-left;
+    padding: 1px 3px;
+}
+
+.unity-vector2-field__input .unity-float-field__input {
+    background-color: rgb(42, 42, 42) !important;
+    border-color: rgb(32, 32, 32) !important;
+    color: rgb(196, 196, 196) !important;
+    height: 18px !important;
+    font-size: 11px !important;
+}
+
+.unity-vector2-field__input FloatField {
+    width: 50px;
+    margin: 0 1px;
+}
+
+.unity-foldout__toggle {
+    min-width: 14px;
+    min-height: 16px;
+    -unity-text-align: middle-center;
+    color: rgb(196, 196, 196);
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    border-width: 0;
+    -unity-font-style: normal;
+}
+
+.inspector-container {
+    color: rgb(196, 196, 196);
+    margin: 0;
+    padding: 0;
+}
+
+.inspector-header {
+    background-color: rgb(36, 36, 36) !important;
+    color: rgb(196, 196, 196);
+    -unity-font-style: bold;
+    font-size: 12px;
+    padding: 4px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(26, 26, 26);
+}
+
+.inspector-header Label {
+    color: rgb(196, 196, 196) !important;
+    -unity-font-style: bold !important;
+    font-size: 12px !important;
+}
+
+.inspector-content {
+    padding: 4px;
+}
+
+.inspector-field {
+    margin: 1px 0;
+}
+
+.inspector-field .unity-base-field__input {
+    background-color: rgb(42, 42, 42);
+    border-color: rgb(32, 32, 32);
+    height: 18px;
+}
+
+.inspector-field .unity-base-field__label {
+    min-width: 100px;
+    padding-right: 4px;
+}
+
+.apply-button {
+    background-color: rgb(70, 96, 124) !important;
+    border-color: rgb(32, 32, 32) !important;
+    color: rgb(196, 196, 196) !important;
+    height: 20px !important;
+    font-size: 11px !important;
+    padding: 2px 8px;
+    margin: 4px;
+    border-width: 1px;
+}
+
+.apply-button:hover {
+    background-color: rgb(78, 103, 133) !important;
+}
+
+.apply-button:active {
+    background-color: rgb(37, 83, 122);
+}

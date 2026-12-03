@@ -1,0 +1,17 @@
+Stuklijst (Bill Of Materials)
+----------------------
+Aantal		Eenheid		Omschrijving			Opmerking
+1053			st			Hele Stenen		
+16			st			Drieklezoren		
+17			st			Gezaagde Stenen		L=45 [mm]
+91			st			Gezaagde Stenen		L=100 [mm]
+17			st			Gezaagde Stenen		L=159 [mm]
+33			st			Gezaagde Stenen		L=122 [mm]
+33			st			Gezaagde Stenen		L=152 [mm]
+16			st			Gezaagde Stenen		L=49 [mm]
+8			st			Gezaagde Stenen		L=140 [mm]
+319			m			Basic Layer		
+160			st			Brug		
+64			st			Stand 60,0		
+80			st			Stopper		
+80			st			Voegvuller		

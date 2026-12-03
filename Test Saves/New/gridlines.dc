@@ -1,0 +1,205 @@
+{
+	"utcTimeStamp": 5250650850875276353,
+    "userName": "Default User",
+    "projectSettingsData": {
+        "brickDimensionsMm": {
+            "x": 210.0,
+            "y": 50.0
+        },
+        "wallHeightMm": 40000.0,
+        "mortarThicknessMm": 10.0,
+        "motionJointThicknessMm": 5.0,
+        "globalRevealType": 0
+    },
+    "wallSegments": [
+        {
+            "uuid": "fe1eb078-a7af-416e-84f6-a2eeec0607f4",
+            "lengthMeters": 50.0,
+            "lengthMm": 50000.0,
+            "isRow0StartWithHalfBrick": false,
+            "isLooseUnRoundedLength": false,
+            "isDesignClosingWall": false,
+            "floorPlanWallDirection": 1,
+            "floorPlanVisualPosition": {
+                "x": -2.3384220600128176,
+                "y": 0.0,
+                "z": 0.07041294127702713
+            },
+            "rectCutouts": [],
+            "motionJoints": [
+                {
+                    "xPositionMm": 2745.0,
+                    "thicknessMm": 5.0
+                },
+                {
+                    "xPositionMm": 10550.0,
+                    "thicknessMm": 5.0
+                }
+            ],
+            "referenceGridLinesHorizontal": [
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 578.8084106445313,
+                        "y": 189.89413452148438
+                    }
+                },
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 606.2902221679688,
+                        "y": 444.0999450683594
+                    }
+                },
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 620.031005859375,
+                        "y": 636.4718627929688
+                    }
+                },
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 668.1239624023438,
+                        "y": 849.4552612304688
+                    }
+                },
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 13291.28125,
+                        "y": 955.5040283203125
+                    }
+                },
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 13690.31640625,
+                        "y": 2160.920654296875
+                    }
+                },
+                {
+                    "isHorizontal": true,
+                    "positionMm": {
+                        "x": 14022.845703125,
+                        "y": 1071.8890380859375
+                    }
+                }
+            ],
+            "referenceGridLinesVertical": [
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 977.2935791015625,
+                        "y": 396.0069274902344
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 1829.2266845703125,
+                        "y": 409.7477111816406
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 3100.25634765625,
+                        "y": 306.69122314453127
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 5102.1279296875,
+                        "y": 411.7872619628906
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 3941.025390625,
+                        "y": 384.30572509765627
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 5967.802734375,
+                        "y": 425.5281982421875
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 6923.08740234375,
+                        "y": 502.0614318847656
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 7984.880859375,
+                        "y": 601.9950561523438
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 13806.701171875,
+                        "y": 556.4694213867188
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 12243.81640625,
+                        "y": 631.2882690429688
+                    }
+                },
+                {
+                    "isHorizontal": false,
+                    "positionMm": {
+                        "x": 14746.095703125,
+                        "y": 539.8429565429688
+                    }
+                }
+            ],
+            "leftPitchCutout": {
+                "isPlaced": true,
+                "isLeftSideDirection": true,
+                "pitchTanValue": 0.17632697522640229,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 45571.828125,
+                "pitchDegree": 10.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 49.97999954223633
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 25000.0,
+                    "y": 49980.0
+                },
+                "wallLocalLevelHeightMeters": 45.57182693481445
+            },
+            "rightPitchCutout": {
+                "isPlaced": false,
+                "isLeftSideDirection": false,
+                "pitchTanValue": 0.0,
+                "centerOffsetMm": 0.0,
+                "levelHeightMm": 0.0,
+                "pitchDegree": 0.0,
+                "wallLocalTopCornerMeters": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalCenterOffsetMm": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "wallLocalLevelHeightMeters": 0.0
+            }
+        }
+    ]
+}
